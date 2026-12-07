@@ -1,6 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:1D4ED8,100:7C3AED&text=Mahesh%20K&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=.NET%20Developer%20%7C%20Azure%20%7C%20Business%20Applications%20%7C%20SQL%20Server&descAlignY=60&descSize=17&animation=fadeIn" alt="Mahesh K — .NET Developer" />
+<picture>
+  <source media="(max-width: 600px)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;width=400&amp;height=120&amp;color=0:0F172A,45:1D4ED8,100:7C3AED&amp;text=Mahesh%20K&amp;fontColor=FFFFFF&amp;fontSize=42&amp;fontAlignY=48" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:1D4ED8,100:7C3AED&text=Mahesh%20K&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=.NET%20Developer%20%7C%20Azure%20%7C%20Business%20Applications%20%7C%20SQL%20Server&descAlignY=60&descSize=17&animation=fadeIn" alt="Mahesh K — .NET Developer" />
+</picture>
 
 ### Building business applications with C#, ASP.NET Core MVC, SQL Server & Azure
 
@@ -34,7 +37,18 @@ I'm a .NET developer focused on building practical, database-driven applications
 
 **Core stack**
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,js,jquery,html,css,bootstrap,git,github&theme=dark" alt="C sharp, .NET, Visual Studio, JavaScript, jQuery, HTML, CSS, Bootstrap, Git and GitHub" />
+<p>
+  <img width="44" src="https://skillicons.dev/icons?i=cs&amp;theme=dark" alt="C#" />
+  <img width="44" src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" alt=".NET" />
+  <img width="44" src="https://skillicons.dev/icons?i=visualstudio&amp;theme=dark" alt="Visual Studio" />
+  <img width="44" src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" />
+  <img width="44" src="https://skillicons.dev/icons?i=jquery&amp;theme=dark" alt="jQuery" />
+  <img width="44" src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML" />
+  <img width="44" src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS" />
+  <img width="44" src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" alt="Bootstrap" />
+  <img width="44" src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" />
+  <img width="44" src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" />
+</p>
 
 <p>
   <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
@@ -47,7 +61,18 @@ I'm a .NET developer focused on building practical, database-driven applications
 
 **Additional tools and areas explored**
 
-<img src="https://skillicons.dev/icons?i=python,react,nextjs,docker,azure,jenkins,terraform,ansible,kubernetes,mongodb&theme=dark" alt="Python, React, Next.js, Docker, Azure, Jenkins, Terraform, Ansible, Kubernetes and MongoDB" />
+<p>
+  <img width="44" src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" />
+  <img width="44" src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" />
+  <img width="44" src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" />
+  <img width="44" src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker" />
+  <img width="44" src="https://skillicons.dev/icons?i=azure&amp;theme=dark" alt="Azure" />
+  <img width="44" src="https://skillicons.dev/icons?i=jenkins&amp;theme=dark" alt="Jenkins" />
+  <img width="44" src="https://skillicons.dev/icons?i=terraform&amp;theme=dark" alt="Terraform" />
+  <img width="44" src="https://skillicons.dev/icons?i=ansible&amp;theme=dark" alt="Ansible" />
+  <img width="44" src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" alt="Kubernetes" />
+  <img width="44" src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" alt="MongoDB" />
+</p>
 
 <sub>Additional tools represent project exposure, labs, or ongoing learning—not a claim of equal expertise in every technology.</sub>
 
@@ -56,11 +81,6 @@ I'm a .NET developer focused on building practical, database-driven applications
 ---
 
 ## 🏆 Major Project Work
-
-<div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### 🏭 Preventive Maintenance Management System
 
@@ -77,17 +97,16 @@ A maintenance-management system for equipment and IT assets, built around schedu
 
 **Technology**
 
-<img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
-<img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-<img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
-<img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-<img src="./assets/technology-buttons/epplus-open-xml.svg" alt="EPPlus and Open XML" />
-<img src="./assets/technology-buttons/questpdf-rotativa.svg" alt="PDF reporting libraries" />
+<p>
+  <img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
+  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
+  <img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
+  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
+  <img src="./assets/technology-buttons/epplus-open-xml.svg" alt="EPPlus and Open XML" />
+  <img src="./assets/technology-buttons/questpdf-rotativa.svg" alt="PDF reporting libraries" />
+</p>
 
 <sub>Internal project — source code is intentionally not linked.</sub>
-
-</td>
-<td width="50%" valign="top">
 
 ### 🎫 Helpdesk Management System
 
@@ -104,19 +123,16 @@ A ticket-management application for IT and maintenance service workflows.
 
 **Technology**
 
-<img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
-<img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-<img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
-<img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-<img src="./assets/technology-buttons/closedxml.svg" alt="ClosedXML" />
-<img src="./assets/technology-buttons/rotativa-pdf.svg" alt="Rotativa PDF" />
+<p>
+  <img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
+  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
+  <img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
+  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
+  <img src="./assets/technology-buttons/closedxml.svg" alt="ClosedXML" />
+  <img src="./assets/technology-buttons/rotativa-pdf.svg" alt="Rotativa PDF" />
+</p>
 
 <sub>Internal project — source code is intentionally not linked.</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 🤖 AI Chat Application — Leo AI
 
@@ -132,20 +148,19 @@ An ASP.NET Core MVC chat application that streams responses from an AI model thr
 
 **Technology**
 
-<img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-<img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
-<img src="./assets/technology-buttons/openrouter-deepseek.svg" alt="OpenRouter and DeepSeek" />
-<img src="./assets/technology-buttons/server-sent-events.svg" alt="Server-Sent Events" />
-<img src="./assets/technology-buttons/render.svg" alt="Render hosting" />
+<p>
+  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
+  <img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
+  <img src="./assets/technology-buttons/openrouter-deepseek.svg" alt="OpenRouter and DeepSeek" />
+  <img src="./assets/technology-buttons/server-sent-events.svg" alt="Server-Sent Events" />
+  <img src="./assets/technology-buttons/render.svg" alt="Render hosting" />
+</p>
 
 <p>
   <a href="https://leo-ai-app.onrender.com/"><img src="./assets/readme-buttons/try-live-demo.svg" alt="Try the live Leo AI demo" /></a>
 </p>
 
 <sub>Live demo link supplied by the project owner; availability may depend on hosting status.</sub>
-
-</td>
-<td width="50%" valign="top">
 
 ### 🎙️ JARVIS Desktop Voice Assistant
 
@@ -161,19 +176,16 @@ A WPF desktop assistant that listens for predefined voice commands and responds 
 
 **Technology**
 
-<img src="./assets/technology-buttons/c-sharp.svg" alt="C sharp" />
-<img src="./assets/technology-buttons/wpf.svg" alt="Windows Presentation Foundation" />
-<img src="./assets/technology-buttons/dotnet-framework-472.svg" alt=".NET Framework 4.7.2" />
-<img src="./assets/technology-buttons/system-speech.svg" alt="System Speech" />
+<p>
+  <img src="./assets/technology-buttons/c-sharp.svg" alt="C sharp" />
+  <img src="./assets/technology-buttons/wpf.svg" alt="Windows Presentation Foundation" />
+  <img src="./assets/technology-buttons/dotnet-framework-472.svg" alt=".NET Framework 4.7.2" />
+  <img src="./assets/technology-buttons/system-speech.svg" alt="System Speech" />
+</p>
 
 <p>
   <a href="https://github.com/MAHESH-666/JARVIS___APP"><img src="./assets/readme-buttons/view-source.svg" alt="View JARVIS source code" /></a>
 </p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 🧾 Supplier Management Application
 
@@ -190,16 +202,15 @@ A structured supplier application covering supplier records and supporting busin
 
 **Technology**
 
-<img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-<img src="./assets/technology-buttons/dotnet-7.svg" alt=".NET 7" />
-<img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
-<img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-<img src="./assets/technology-buttons/automapper.svg" alt="AutoMapper" />
+<p>
+  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
+  <img src="./assets/technology-buttons/dotnet-7.svg" alt=".NET 7" />
+  <img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
+  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
+  <img src="./assets/technology-buttons/automapper.svg" alt="AutoMapper" />
+</p>
 
 <sub>Internal/POC source is not linked here.</sub>
-
-</td>
-<td width="50%" valign="top">
 
 ### 📋 Service Request Tracker
 
@@ -214,101 +225,55 @@ A .NET 8 MVC application for managing service requests through a database-backed
 
 **Technology**
 
-<img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
-<img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-<img src="./assets/technology-buttons/ef-core-8.svg" alt="Entity Framework Core 8" />
-<img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-<img src="./assets/technology-buttons/rotativa-pdf.svg" alt="Rotativa PDF" />
+<p>
+  <img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
+  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
+  <img src="./assets/technology-buttons/ef-core-8.svg" alt="Entity Framework Core 8" />
+  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
+  <img src="./assets/technology-buttons/rotativa-pdf.svg" alt="Rotativa PDF" />
+</p>
 
 <p>
   <a href="https://github.com/MAHESH-666/ServiceRequestTracker"><img src="./assets/readme-buttons/view-source.svg" alt="View Service Request Tracker source" /></a>
 </p>
 
-</td>
-</tr>
-</table>
-</div>
-
 ## 🌟 Developer Milestones
 
 <sub>These are portfolio milestones from my development work, not official GitHub-issued achievement badges.</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<strong>01 · Master-Driven PM Scheduling</strong><br />
+**01 · Master-Driven PM Scheduling**  
 Built preventive-maintenance scheduling around equipment master dates and buffer-based due-date tracking in an ASP.NET Core MVC application.
 
-</td>
-<td width="50%" valign="top">
-
-<strong>02 · Configurable PM & IT Notifications</strong><br />
+**02 · Configurable PM & IT Notifications**  
 Implemented reminder settings for run time and advance-notice days, with scheduled PM and IT notification emails.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>03 · PM Execution & Review Workflows</strong><br />
+**03 · PM Execution & Review Workflows**  
 Worked on execution records, checklist association, completion details, review/approval steps, and audit-history screens.
 
-</td>
-<td width="50%" valign="top">
-
-<strong>04 · Audit Trails & Archive Management</strong><br />
+**04 · Audit Trails & Archive Management**  
 Added historical tracking and archive-oriented database workflows to support traceability and reduce clutter in operational tables.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>05 · Helpdesk Ticket Lifecycle</strong><br />
+**05 · Helpdesk Ticket Lifecycle**  
 Developed ticketing workflows for assignment, status, priorities, categories, teams, SLA tracking, notifications, and exports.
 
-</td>
-<td width="50%" valign="top">
-
-<strong>06 · Linked Service Tickets</strong><br />
+**06 · Linked Service Tickets**  
 Worked on parent/child ticket relationships so related requests can be linked and their resolution dependencies tracked.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>07 · Database-Driven .NET Applications</strong><br />
+**07 · Database-Driven .NET Applications**  
 Built MVC features with SQL Server and Entity Framework Core, including database-first models, validations, queries, and stored-procedure integrations.
 
-</td>
-<td width="50%" valign="top">
-
-<strong>08 · Reports & File-Based Data Workflows</strong><br />
+**08 · Reports & File-Based Data Workflows**  
 Integrated spreadsheet and PDF capabilities using libraries including EPPlus, Open XML, ClosedXML, Rotativa, and QuestPDF where applicable.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>09 · Streaming AI Chat</strong><br />
+**09 · Streaming AI Chat**  
 Built Leo AI with ASP.NET Core MVC, OpenRouter/DeepSeek integration, and streaming responses; a live demo is hosted on Render.
 
-<br /><a href="https://leo-ai-app.onrender.com/">Open Leo AI demo →</a>
+<a href="https://leo-ai-app.onrender.com/">Open Leo AI demo →</a>
 
-</td>
-<td width="50%" valign="top">
-
-<strong>10 · Windows Voice Assistant</strong><br />
+**10 · Windows Voice Assistant**  
 Created a C# WPF desktop assistant using System.Speech for voice commands and spoken responses.
 
-<br /><a href="https://github.com/MAHESH-666/JARVIS___APP">View JARVIS source →</a>
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/MAHESH-666/JARVIS___APP">View JARVIS source →</a>
 
 ---
 
