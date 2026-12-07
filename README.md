@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(max-width: 600px)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;width=400&amp;height=120&amp;color=0:0F172A,45:1D4ED8,100:7C3AED&amp;text=Mahesh%20K&amp;fontColor=FFFFFF&amp;fontSize=42&amp;fontAlignY=48" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:1D4ED8,100:7C3AED&text=Mahesh%20K&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=.NET%20Developer%20%7C%20Azure%20%7C%20Business%20Applications%20%7C%20SQL%20Server&descAlignY=60&descSize=17&animation=fadeIn" alt="Mahesh K — .NET Developer" />
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,45:1D4ED8,100:7C3AED&text=Mahesh%20K&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=.NET%20Developer%20%7C%20Azure%20%7C%20Business%20Applications%20%7C%20SQL%20Server&descAlignY=60&descSize=17&animation=fadeIn" alt="Mahesh K — .NET Developer" />
 
 ### Building business applications with C#, ASP.NET Core MVC, SQL Server & Azure
 
