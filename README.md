@@ -80,65 +80,26 @@ I'm a .NET developer focused on building practical, database-driven applications
 ## Featured Projects
 
 <p align="center">
-  <img width="256" src="./assets/projects/maintenance.svg" alt="Preventive Maintenance — Track equipment and IT assets, schedule recurring checks, and route work for approval. .NET 8 · EF Core · SQL Server. Internal project." />
-  <img width="256" src="./assets/projects/helpdesk.svg" alt="Helpdesk Management — Assign tickets to teams, link related requests, and track service deadlines and priority. .NET 8 · MVC · SQL Server. Internal project." />
-  <a href="https://leo-ai-app.onrender.com/"><img width="256" src="./assets/projects/leo.svg" alt="Leo AI Chat — Stream DeepSeek replies into the chat window as they arrive through OpenRouter. ASP.NET Core · Server-Sent Events. Try live demo." /></a>
+  <img width="256" src="./assets/projects/maintenance.svg" alt="Preventive Maintenance — Track equipment and IT assets, schedule recurring checks, and route work for approval. C# · ASP.NET Core 8 MVC · EF Core · SQL Server · EPPlus · Open XML. Internal project." />
+  <img width="256" src="./assets/projects/helpdesk.svg" alt="Helpdesk Management — Assign tickets to teams, link related requests, and track service deadlines and priority. C# · ASP.NET Core 8 MVC · EF Core · SQL Server · ClosedXML · Rotativa. Internal project." />
+  <a href="https://leo-ai-app.onrender.com/"><img width="256" src="./assets/projects/leo.svg" alt="Leo AI Chat — Stream DeepSeek replies into the chat window as they arrive through OpenRouter. C# · ASP.NET Core 8 MVC · OpenRouter · DeepSeek · Server-sent events · Render. Try live demo." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MAHESH-666/JARVIS___APP"><img width="256" src="./assets/projects/jarvis.svg" alt="JARVIS Voice Assistant — Open websites by voice and hear spoken replies using a custom list of commands. C# · WPF · System.Speech. View source." /></a>
-  <img width="256" src="./assets/projects/aasyn.svg" alt="AAsyn intelligenceX HRMS &amp; Payroll — Manage leave, attendance, payroll approvals and payslips across multiple organizations. .NET 8 · EF Core · SQL Server. Personal project." />
-  <img width="256" src="./assets/projects/icon-music.svg" alt="ICON Music — Play music on web and mobile and sync playlists and favorites across devices. .NET MAUI · ASP.NET Core · SQLite. Private source." />
+  <a href="https://github.com/MAHESH-666/JARVIS___APP"><img width="256" src="./assets/projects/jarvis.svg" alt="JARVIS Voice Assistant — Open websites by voice and hear spoken replies using a custom list of commands. C# · WPF · .NET Framework 4.7.2 · System.Speech. View source." /></a>
+  <img width="256" src="./assets/projects/aasyn.svg" alt="AAsyn intelligenceX HRMS &amp; Payroll — Manage leave, attendance, payroll approvals and payslips across multiple organizations. C# · ASP.NET Core 8 MVC · AJAX · EF Core 8 · SQL Server · jQuery · ASP.NET Core Identity · Bootstrap 5 · HTML5 · CSS3. Personal project." />
+  <img width="256" src="./assets/projects/icon-music.svg" alt="ICON Music — Play music on web and mobile and sync playlists and favorites across devices. C# · .NET 10 · .NET MAUI · ASP.NET Core Identity · EF Core · SQLite · Audius API · YouTube embedded player. Private source." />
 </p>
 
 <p align="center">
-  <img width="256" src="./assets/projects/pixelkit.svg" alt="PixelKit — Edit images, work with PDFs and extract text from scans directly on your device. Vite · Capacitor · PDF.js · Canvas. Private source." />
-  <img width="256" src="./assets/projects/best-gallery.svg" alt="Best Gallery — Browse and edit photos and videos offline. Save edits as copies to keep the originals. Java · Android · Media3 · OpenCV. Private source." />
-  <img width="256" src="./assets/projects/jobconfirm.svg" alt="JobConfirm — Build a résumé and compare it with a job description to spot missing skills and keywords. Node.js · Express · Supabase. Private source." />
+  <img width="256" src="./assets/projects/pixelkit.svg" alt="PixelKit — Edit images, work with PDFs and extract text from scans directly on your device. JavaScript · Vite · Capacitor · Canvas · PDF.js · pdf-lib · Tesseract.js · JSZip · Node.js · Express. Private source." />
+  <img width="256" src="./assets/projects/best-gallery.svg" alt="Best Gallery — Browse and edit photos and videos offline. Java 17 · Android SDK · AndroidX RecyclerView · Media3 · MediaStore · ExoPlayer · OpenCV · YuNet · SFace. Private source." />
+  <img width="256" src="./assets/projects/jobconfirm.svg" alt="JobConfirm — Build a résumé and compare it with a job description to spot missing skills and keywords. Java · Android WebView · JavaScript · Node.js · Express · Supabase · esbuild · PDF.js · fflate. Private source." />
 </p>
 
 <p align="center">
-  <img width="256" src="./assets/projects/pekata.svg" alt="Pekata — Practice 13-card rummy offline against bots, complete daily goals and track your progress. Android · JavaScript · HTML · CSS. Private source." />
+  <img width="256" src="./assets/projects/pekata.svg" alt="Pekata — Practice 13-card rummy offline against bots, complete daily goals and track your progress. Android SDK · JavaScript · HTML · CSS · Gradle · Google Play Billing · AdMob. Private source." />
 </p>
-
-<details>
-<summary><strong>Explore all 10 projects and their tech stacks</strong></summary>
-
-- **Preventive Maintenance** — I used equipment records to calculate due dates and added configurable email reminders for maintenance and IT teams. Reviewers can check completed work against checklists and audit history.  
-  **Tech stack** · C#, ASP.NET Core 8 MVC, EF Core, SQL Server, EPPlus and Open XML
-
-- **Helpdesk** — I linked parent and child tickets so teams can see which requests depend on each other. I also added SLA tracking, email notifications, and spreadsheet and PDF exports.  
-  **Tech stack** · C#, ASP.NET Core 8 MVC, EF Core, SQL Server, ClosedXML and Rotativa
-
-- **[Leo AI](https://leo-ai-app.onrender.com/)** — I connected ASP.NET Core MVC to DeepSeek through OpenRouter and used server-sent events to display each part of a reply as it arrives.  
-  **Tech stack** · C#, ASP.NET Core 8 MVC, OpenRouter, DeepSeek, server-sent events and Render
-
-- **[JARVIS](https://github.com/MAHESH-666/JARVIS___APP)** — I built a Windows assistant that reads its voice commands from a text file, so I can change the command list without rebuilding the app.  
-  **Tech stack** · C#, WPF, .NET Framework 4.7.2 and System.Speech
-
-- **AAsyn intelligenceX HRMS & Payroll** (personal project) — Manage leave, attendance, payroll approvals and payslips across multiple organizations.  
-  **Tech stack** · C#, ASP.NET Core 8 MVC, EF Core 8, SQL Server, ASP.NET Core Identity, Bootstrap 5, jQuery, AJAX, HTML5 and CSS3
-
-- **ICON Music** — Play music on web and mobile and sync playlists and favorites across devices.  
-  **Tech stack** · C#, .NET 10, .NET MAUI, ASP.NET Core Identity, EF Core, SQLite, YouTube embedded player and Audius API
-
-- **PixelKit** — Edit images, work with PDFs and extract text from scans directly on your device.  
-  **Tech stack** · JavaScript, Vite, Capacitor, Canvas, PDF.js, pdf-lib, Tesseract.js, JSZip, Node.js and Express
-
-- **Best Gallery** — Browse and edit photos and videos offline. Save edits as copies to keep the originals.  
-  **Tech stack** · Java 17, Android SDK, MediaStore, AndroidX RecyclerView, Media3, ExoPlayer and OpenCV with YuNet and SFace
-
-- **JobConfirm** — Build a résumé and compare it with a job description to spot missing skills and keywords.  
-  **Tech stack** · Java, Android WebView, JavaScript, Node.js, Express, Supabase, esbuild, PDF.js and fflate
-
-- **Pekata** — Practice 13-card rummy offline against bots, complete daily goals and track your progress.  
-  **Tech stack** · Android SDK, JavaScript, HTML, CSS, Gradle, Google Play Billing and AdMob
-
-</details>
-
-## How I Work
-
-I start with the people who use the software. For a maintenance team, that means making it easy to see what’s due, who completed the work, and who approved it. I keep the C# code readable, validate data at entry, and preserve a history of important changes.
 
 ## 🤝 Let's Connect
 
