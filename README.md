@@ -77,210 +77,35 @@ I'm a .NET developer focused on building practical, database-driven applications
 
 ---
 
-## 🏆 Major Project Work
+## Featured Projects
 
-### 🏭 Preventive Maintenance Management System
-
-**Enterprise workflow application · Private source**
-
-A maintenance-management system for equipment and IT assets, built around scheduled preventive maintenance and execution workflows.
-
-- Equipment and IT asset master management
-- Master-driven PM schedules and due-date tracking
-- Configurable maintenance and IT reminder emails
-- PM execution, checklists, and review/approval workflows
-- Audit history and archive management
-- Spreadsheet and PDF/document reporting
-
-**Technology**
-
-<p>
-  <img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
-  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-  <img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
-  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-  <img src="./assets/technology-buttons/epplus-open-xml.svg" alt="EPPlus and Open XML" />
-  <img src="./assets/technology-buttons/questpdf-rotativa.svg" alt="PDF reporting libraries" />
+<p align="center">
+  <img width="256" src="./assets/projects/maintenance.svg" alt="Preventive Maintenance — Track equipment and IT assets, schedule recurring checks, and route work for approval. .NET 8 · EF Core · SQL Server. Internal project." />
+  <img width="256" src="./assets/projects/helpdesk.svg" alt="Helpdesk Management — Assign tickets to teams, link related requests, and track service deadlines and priority. .NET 8 · MVC · SQL Server. Internal project." />
+  <a href="https://leo-ai-app.onrender.com/"><img width="256" src="./assets/projects/leo.svg" alt="Leo AI Chat — Stream DeepSeek replies into the chat window as they arrive through OpenRouter. ASP.NET Core · Server-Sent Events. Try live demo." /></a>
 </p>
 
-<sub>Internal project — source code is intentionally not linked.</sub>
-
-### 🎫 Helpdesk Management System
-
-**Enterprise ticketing application · Private source**
-
-A ticket-management application for IT and maintenance service workflows.
-
-- Ticket creation, assignment, ownership, status, and priority management
-- Teams, categories, subcategories, and SLA policies
-- Parent/child ticket relationships
-- Knowledge base and configurable email notifications
-- Audit/history and archive management
-- Spreadsheet and PDF export capabilities
-
-**Technology**
-
-<p>
-  <img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
-  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-  <img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
-  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-  <img src="./assets/technology-buttons/closedxml.svg" alt="ClosedXML" />
-  <img src="./assets/technology-buttons/rotativa-pdf.svg" alt="Rotativa PDF" />
+<p align="center">
+  <a href="https://github.com/MAHESH-666/JARVIS___APP"><img width="256" src="./assets/projects/jarvis.svg" alt="JARVIS Voice Assistant — Open websites by voice and hear spoken replies using a custom list of commands. C# · WPF · System.Speech. View source." /></a>
+  <img width="256" src="./assets/projects/suppliers.svg" alt="Supplier Management — Organize supplier profiles by group and keep contacts and banking details in one place. .NET 7 · EF Core · AutoMapper. Private prototype." />
+  <a href="https://github.com/MAHESH-666/ServiceRequestTracker"><img width="256" src="./assets/projects/requests.svg" alt="Service Request Tracker — Create and update service requests, filter records, and export reports as PDFs. .NET 8 · SQL Server · Rotativa. View source." /></a>
 </p>
 
-<sub>Internal project — source code is intentionally not linked.</sub>
+<details>
+<summary><strong>More about the projects</strong></summary>
 
-### 🤖 AI Chat Application — Leo AI
+- **Preventive Maintenance** — I used equipment records to calculate due dates and added configurable email reminders for maintenance and IT teams. Reviewers can check completed work against checklists and audit history.
+- **Helpdesk** — I linked parent and child tickets so teams can see which requests depend on each other. I also added SLA tracking, email notifications, and spreadsheet and PDF exports.
+- **[Leo AI](https://leo-ai-app.onrender.com/)** — I connected ASP.NET Core MVC to DeepSeek through OpenRouter and used server-sent events to display each part of a reply as it arrives.
+- **[JARVIS](https://github.com/MAHESH-666/JARVIS___APP)** — I built a Windows assistant that reads its voice commands from a text file, so I can change the command list without rebuilding the app.
+- **Supplier Management** — I built a prototype with separate services for supplier records and a repository layer for SQL Server access.
+- **[Service Request Tracker](https://github.com/MAHESH-666/ServiceRequestTracker)** — I mapped an existing SQL Server database with EF Core and used Rotativa to generate PDF reports.
 
-**Conversational AI · Live demo**
+</details>
 
-An ASP.NET Core MVC chat application that streams responses from an AI model through an API integration.
+## How I Work
 
-- Dedicated chat interface and controller/service separation
-- Streaming responses delivered incrementally to the browser
-- OpenRouter integration with a DeepSeek chat model
-- API key read from configuration/environment settings
-- Hosted demo available on Render
-
-**Technology**
-
-<p>
-  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-  <img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
-  <img src="./assets/technology-buttons/openrouter-deepseek.svg" alt="OpenRouter and DeepSeek" />
-  <img src="./assets/technology-buttons/server-sent-events.svg" alt="Server-Sent Events" />
-  <img src="./assets/technology-buttons/render.svg" alt="Render hosting" />
-</p>
-
-<p>
-  <a href="https://leo-ai-app.onrender.com/"><img src="./assets/readme-buttons/try-live-demo.svg" alt="Try the live Leo AI demo" /></a>
-</p>
-
-<sub>Live demo link supplied by the project owner; availability may depend on hosting status.</sub>
-
-### 🎙️ JARVIS Desktop Voice Assistant
-
-**Windows desktop application · Public source**
-
-A WPF desktop assistant that listens for predefined voice commands and responds with spoken output.
-
-- Speech recognition through the system microphone
-- Text-to-speech responses
-- Command list loaded from a text file
-- Voice commands to open common websites
-- Desktop UI with animated visual assets
-
-**Technology**
-
-<p>
-  <img src="./assets/technology-buttons/c-sharp.svg" alt="C sharp" />
-  <img src="./assets/technology-buttons/wpf.svg" alt="Windows Presentation Foundation" />
-  <img src="./assets/technology-buttons/dotnet-framework-472.svg" alt=".NET Framework 4.7.2" />
-  <img src="./assets/technology-buttons/system-speech.svg" alt="System Speech" />
-</p>
-
-<p>
-  <a href="https://github.com/MAHESH-666/JARVIS___APP"><img src="./assets/readme-buttons/view-source.svg" alt="View JARVIS source code" /></a>
-</p>
-
-### 🧾 Supplier Management Application
-
-**Supplier management proof of concept · Private source**
-
-A structured supplier application covering supplier records and supporting business information.
-
-- Supplier profiles and contact persons
-- Classification and supplier grouping
-- Banking-detail management
-- Registration and authentication screens
-- Separate domain models, service interfaces, and service implementations
-- Repository and Unit of Work patterns
-
-**Technology**
-
-<p>
-  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-  <img src="./assets/technology-buttons/dotnet-7.svg" alt=".NET 7" />
-  <img src="./assets/technology-buttons/ef-core.svg" alt="Entity Framework Core" />
-  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-  <img src="./assets/technology-buttons/automapper.svg" alt="AutoMapper" />
-</p>
-
-<sub>Internal/POC source is not linked here.</sub>
-
-### 📋 Service Request Tracker
-
-**Public portfolio project**
-
-A .NET 8 MVC application for managing service requests through a database-backed web interface.
-
-- Create, update, filter, and delete service requests
-- Entity Framework Core database-first approach
-- SQL Server-backed request records
-- PDF export functionality
-
-**Technology**
-
-<p>
-  <img src="./assets/technology-buttons/dotnet-8.svg" alt=".NET 8" />
-  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-  <img src="./assets/technology-buttons/ef-core-8.svg" alt="Entity Framework Core 8" />
-  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-  <img src="./assets/technology-buttons/rotativa-pdf.svg" alt="Rotativa PDF" />
-</p>
-
-<p>
-  <a href="https://github.com/MAHESH-666/ServiceRequestTracker"><img src="./assets/readme-buttons/view-source.svg" alt="View Service Request Tracker source" /></a>
-</p>
-
-## 🌟 Developer Milestones
-
-<sub>These are portfolio milestones from my development work, not official GitHub-issued achievement badges.</sub>
-
-**01 · Master-Driven PM Scheduling**  
-Built preventive-maintenance scheduling around equipment master dates and buffer-based due-date tracking in an ASP.NET Core MVC application.
-
-**02 · Configurable PM & IT Notifications**  
-Implemented reminder settings for run time and advance-notice days, with scheduled PM and IT notification emails.
-
-**03 · PM Execution & Review Workflows**  
-Worked on execution records, checklist association, completion details, review/approval steps, and audit-history screens.
-
-**04 · Audit Trails & Archive Management**  
-Added historical tracking and archive-oriented database workflows to support traceability and reduce clutter in operational tables.
-
-**05 · Helpdesk Ticket Lifecycle**  
-Developed ticketing workflows for assignment, status, priorities, categories, teams, SLA tracking, notifications, and exports.
-
-**06 · Linked Service Tickets**  
-Worked on parent/child ticket relationships so related requests can be linked and their resolution dependencies tracked.
-
-**07 · Database-Driven .NET Applications**  
-Built MVC features with SQL Server and Entity Framework Core, including database-first models, validations, queries, and stored-procedure integrations.
-
-**08 · Reports & File-Based Data Workflows**  
-Integrated spreadsheet and PDF capabilities using libraries including EPPlus, Open XML, ClosedXML, Rotativa, and QuestPDF where applicable.
-
-**09 · Streaming AI Chat**  
-Built Leo AI with ASP.NET Core MVC, OpenRouter/DeepSeek integration, and streaming responses; a live demo is hosted on Render.
-
-<a href="https://leo-ai-app.onrender.com/">Open Leo AI demo →</a>
-
-**10 · Windows Voice Assistant**  
-Created a C# WPF desktop assistant using System.Speech for voice commands and spoken responses.
-
-<a href="https://github.com/MAHESH-666/JARVIS___APP">View JARVIS source →</a>
-
----
-
-## 🎯 What I Care About
-
-- ✅ Writing readable, maintainable C# code
-- ✅ Building useful features around real business needs
-- ✅ Reliable data access, validation, and reporting
-- ✅ Notification workflows, auditability, and troubleshooting
-- ✅ Learning modern .NET practices and improving through projects
+I start with the people who use the software. For a maintenance team, that means making it easy to see what’s due, who completed the work, and who approved it. I keep the C# code readable, validate data at entry, and preserve a history of important changes.
 
 ## 🤝 Let's Connect
 
@@ -290,7 +115,5 @@ Created a C# WPF desktop assistant using System.Speech for voice commands and sp
 <a href="https://github.com/MAHESH-666"><img src="./assets/readme-buttons/github-profile.svg" alt="GitHub profile" /></a>
 <a href="https://github.com/MAHESH-666?tab=repositories"><img src="./assets/readme-buttons/all-projects.svg" alt="All repositories" /></a>
 <a href="https://leo-ai-app.onrender.com/"><img src="./assets/readme-buttons/live-ai-demo.svg" alt="Live AI chat demo" /></a>
-
-*Focused on practical software, continuous learning, and shipping better solutions.*
 
 </div>
