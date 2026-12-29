@@ -80,27 +80,27 @@ I'm a .NET developer focused on building practical, database-driven applications
 ## Featured Projects
 
 <p align="center">
-  <img width="256" src="./assets/projects/maintenance.svg" alt="Preventive Maintenance — Track equipment and IT assets, schedule recurring checks, and route work for approval. C# · ASP.NET Core 8 MVC · EF Core · SQL Server · EPPlus · Open XML. Internal project." />
-  <img width="256" src="./assets/projects/helpdesk.svg" alt="Helpdesk Management — Assign tickets to teams, link related requests, and track service deadlines and priority. C# · ASP.NET Core 8 MVC · EF Core · SQL Server · ClosedXML · Rotativa. Internal project." />
-  <a href="https://leo-ai-app.onrender.com/"><img width="256" src="./assets/projects/leo.svg" alt="Leo AI Chat — Stream DeepSeek replies into the chat window as they arrive through OpenRouter. C# · ASP.NET Core 8 MVC · OpenRouter · DeepSeek · Server-sent events · Render. Try live demo." /></a>
+  <img width="256" height="306" src="./assets/projects/maintenance.svg?v=306-1" alt="Preventive Maintenance — Track equipment and IT assets, schedule recurring checks, and route work for approval. C# · ASP.NET Core 8 MVC · EF Core · SQL Server · EPPlus · Open XML. Internal project." />
+  <img width="256" height="306" src="./assets/projects/helpdesk.svg?v=306-1" alt="Helpdesk Management — Assign tickets to teams, link related requests, and track service deadlines and priority. C# · ASP.NET Core 8 MVC · EF Core · SQL Server · ClosedXML · Rotativa. Internal project." />
+  <a href="https://leo-ai-app.onrender.com/"><img width="256" height="306" src="./assets/projects/leo.svg?v=306-1" alt="Leo AI Chat — Stream DeepSeek replies into the chat window as they arrive through OpenRouter. C# · ASP.NET Core 8 MVC · OpenRouter · DeepSeek · Server-sent events · Render. Try live demo." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MAHESH-666/JARVIS___APP"><img width="256" src="./assets/projects/jarvis.svg" alt="JARVIS Voice Assistant — Open websites by voice and hear spoken replies using a custom list of commands. C# · WPF · .NET Framework 4.7.2 · System.Speech. View source." /></a>
-  <img width="256" src="./assets/projects/aasyn.svg" alt="AAsyn intelligenceX HRMS &amp; Payroll — Manage leave, attendance, payroll approvals and payslips across multiple organizations. C# · ASP.NET Core 8 MVC · AJAX · EF Core 8 · SQL Server · jQuery · ASP.NET Core Identity · Bootstrap 5 · HTML5 · CSS3. Personal project." />
-  <img width="256" src="./assets/projects/icon-music.svg" alt="ICON Music — Play music on web and mobile and sync playlists and favorites across devices. C# · .NET 10 · .NET MAUI · ASP.NET Core Identity · EF Core · SQLite · Audius API · YouTube embedded player. Private source." />
+  <a href="https://github.com/MAHESH-666/JARVIS___APP"><img width="256" height="306" src="./assets/projects/jarvis.svg?v=306-1" alt="JARVIS Voice Assistant — Open websites by voice and hear spoken replies using a custom list of commands. C# · WPF · .NET Framework 4.7.2 · System.Speech. View source." /></a>
+  <img width="256" height="306" src="./assets/projects/aasyn.svg?v=306-1" alt="AAsyn intelligenceX HRMS &amp; Payroll — Manage leave, attendance, payroll approvals and payslips across multiple organizations. C# · ASP.NET Core 8 MVC · AJAX · EF Core 8 · SQL Server · jQuery · ASP.NET Core Identity · Bootstrap 5 · HTML5 · CSS3. Personal project." />
+  <img width="256" height="306" src="./assets/projects/icon-music.svg?v=306-1" alt="ICON Music — Play music on web and mobile and sync playlists and favorites across devices. C# · .NET 10 · .NET MAUI · ASP.NET Core Identity · EF Core · SQLite · Audius API · YouTube embedded player. Private source." />
 </p>
 
 <p align="center">
-  <img width="256" src="./assets/projects/pixelkit.svg" alt="PixelKit — Edit images, work with PDFs and extract text from scans directly on your device. JavaScript · Vite · Capacitor · Canvas · PDF.js · pdf-lib · Tesseract.js · JSZip · Node.js · Express. Private source." />
-  <img width="256" src="./assets/projects/best-gallery.svg" alt="Best Gallery — Browse and edit photos and videos offline. Java 17 · Android SDK · AndroidX RecyclerView · Media3 · MediaStore · ExoPlayer · OpenCV · YuNet · SFace. Private source." />
-  <img width="256" src="./assets/projects/jobconfirm.svg" alt="JobConfirm — Build a résumé and compare it with a job description to spot missing skills and keywords. Java · Android WebView · JavaScript · Node.js · Express · Supabase · esbuild · PDF.js · fflate. Private source." />
+  <img width="256" height="306" src="./assets/projects/pixelkit.svg?v=306-1" alt="PixelKit — Edit images, work with PDFs and extract text from scans directly on your device. JavaScript · Vite · Capacitor · Canvas · PDF.js · pdf-lib · Tesseract.js · JSZip · Node.js · Express. Private source." />
+  <img width="256" height="306" src="./assets/projects/best-gallery.svg?v=306-1" alt="Best Gallery — Browse and edit photos and videos offline. Java 17 · Android SDK · AndroidX RecyclerView · Media3 · MediaStore · ExoPlayer · OpenCV · YuNet · SFace. Private source." />
+  <img width="256" height="306" src="./assets/projects/jobconfirm.svg?v=306-1" alt="JobConfirm — Build a résumé and compare it with a job description to spot missing skills and keywords. Java · Android WebView · JavaScript · Node.js · Express · Supabase · esbuild · PDF.js · fflate. Private source." />
 </p>
 
 <p align="center">
-  <img width="256" src="./assets/projects/pekata.svg" alt="Pekata — Practice 13-card rummy offline against bots, complete daily goals and track your progress. Android SDK · JavaScript · HTML · CSS · Gradle · Google Play Billing · AdMob. Private source." />
-  <img width="256" src="./assets/projects/qwen-qwen.svg" alt="Qwen Creative (Qwen-Qwen) — Generate images and videos, track progress, and revisit past creations in the studio. C# · ASP.NET Core 10 MVC · EF Core · SQL Server · Razor · JavaScript · AJAX · CSS · WaveSpeedAI · Razorpay. Private source." />
-  <img width="256" src="./assets/projects/down-git.svg" alt="OneDownGit (Down-Git) — Browse GitHub repositories and download selected files and folders as a ZIP archive. C# · ASP.NET Core 10 MVC · Razor · JavaScript · HTML · CSS · GitHub REST API · ZIP. Private source." />
+  <img width="256" height="306" src="./assets/projects/pekata.svg?v=306-1" alt="Pekata — Practice 13-card rummy offline against bots, complete daily goals and track your progress. Android SDK · JavaScript · HTML · CSS · Gradle · Google Play Billing · AdMob. Private source." />
+  <img width="256" height="306" src="./assets/projects/qwen-qwen.svg?v=306-1" alt="Qwen Creative (Qwen-Qwen) — Generate images and videos, track progress, and revisit past creations in the studio. C# · ASP.NET Core 10 MVC · EF Core · SQL Server · Razor · JavaScript · AJAX · CSS · WaveSpeedAI · Razorpay. Private source." />
+  <img width="256" height="306" src="./assets/projects/down-git.svg?v=306-1" alt="OneDownGit (Down-Git) — Browse GitHub repositories and download selected files and folders as a ZIP archive. C# · ASP.NET Core 10 MVC · Razor · JavaScript · HTML · CSS · GitHub REST API · ZIP. Private source." />
 </p>
 
 ## 🤝 Let's Connect
