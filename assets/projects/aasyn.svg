@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="242" viewBox="0 0 256 242" role="img">
+<title>AAsyn intelligenceX HRMS &amp; Payroll</title>
+<defs>
+  <linearGradient id="pink" x2="1" y2="1">
+    <stop stop-color="#fff2f8"/><stop offset=".55" stop-color="#ffdbe2"/><stop offset="1" stop-color="#ffa7c9"/>
+  </linearGradient>
+</defs>
+<rect x="3" y="4" width="250" height="234" rx="20" fill="url(#pink)" stroke="#f599c1"/>
+<path d="M149 5q38 48 103 56M169 5q32 33 83 41M189 5q27 23 63 26" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="2"/>
+<rect x="19" y="19" width="38" height="38" rx="12" fill="#94134f"/>
+<path transform="translate(26 26) scale(.75)" d="M3 7h26v19H3z M3 13h26 M8 20h6 M21 20h3" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Arial, sans-serif" fill="#3f0b29">
+  <text x="232" y="43" text-anchor="end" font-size="14" font-weight="bold" fill="#92104f">05</text>
+  <text x="19" y="74" font-size="16" font-weight="bold">AAsyn intelligenceX<tspan x="19" dy="18">HRMS &amp; Payroll</tspan></text>
+  <g font-size="14" fill="#54203c">
+    <text x="19" y="108">Manage leave, attendance,</text>
+    <text x="19" y="128">payroll approvals and payslips</text>
+    <text x="19" y="148">across multiple organizations.</text>
+  </g>
+  <text x="19" y="176" font-size="12" font-weight="bold" fill="#791443">.NET 8 · EF Core · SQL Server</text>
+  <path stroke="#bf5185" stroke-opacity=".5" d="M19 190h218"/>
+  <text x="19" y="218" font-size="14" font-weight="bold" fill="#770c43">Personal project</text>
+  <path transform="translate(217 202)" d="M3 8h14v10H3z M6 8V5a4 4 0 0 1 8 0v3" stroke="#770c43" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
