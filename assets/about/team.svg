@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="206" viewBox="0 0 256 206" role="img">
+<title>Working together</title>
+<defs><linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#fff2f8"/><stop offset="55%" stop-color="#ffdaef"/><stop offset="100%" stop-color="#f5ade0"/>
+</linearGradient></defs>
+<rect x="3" y="4" width="250" height="198" rx="20" fill="url(#pink)" stroke="#f599c1"/>
+<rect x="17" y="17" width="34" height="34" rx="11" fill="#94134f"/>
+<path transform="translate(23 23) scale(.92)" d="M3 20V18Q3 13 9 13T15 18V20M5 7A4 4 0 1 0 13 7A4 4 0 1 0 5 7M16 4Q22 7 16 10M17 14Q21 15 21 20" stroke="white" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#3f0b29" font-family="Arial, sans-serif" font-weight="bold">
+<text x="60" y="40" font-size="17">Working together</text>
+<g font-size="14" font-weight="normal" fill="#54203c">
+<text x="17" y="76">I’m open to .NET projects</text>
+<text x="17" y="97">where teams need to track</text>
+<text x="17" y="118">approvals, send reminders or</text>
+<text x="17" y="139">trace changes in audit logs.</text>
+<text x="17" y="160">I like writing code that other</text>
+<text x="17" y="181">developers can maintain.</text>
+</g></g></svg>

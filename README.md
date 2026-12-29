@@ -20,13 +20,11 @@
 
 ## 👋 About Me
 
-I'm a .NET developer focused on building practical, database-driven applications and business workflows. My work spans HR and payroll, preventive maintenance, helpdesk workflows, AI chat, and mobile apps.
-
-- 🧩 **Backend:** C#, ASP.NET Core MVC, Entity Framework Core, ADO.NET
-- 🗄️ **Data:** SQL Server, T-SQL, stored procedures, database-first development
-- 🖥️ **Web:** JavaScript, jQuery, AJAX, HTML, CSS, Bootstrap
-- 🏗️ **Engineering focus:** workflow design, validations, notifications, reporting, audit history, troubleshooting, and maintainable application code
-- 🤝 Interested in collaborating on useful .NET projects and connecting with other developers
+<p align="center">
+  <img width="256" height="206" src="./assets/about/work.svg" alt="What I build — I’m a .NET developer. I build apps that help teams run payroll, schedule maintenance and resolve support tickets. I also build AI chat tools and mobile apps." />
+  <img width="256" height="206" src="./assets/about/approach.svg" alt="How I build — I use C# and ASP.NET Core MVC with SQL Server. I work with existing databases, write T-SQL stored procedures and connect web forms to data using EF Core and ADO.NET." />
+  <img width="256" height="206" src="./assets/about/team.svg" alt="Working together — I’m open to .NET projects where teams need to track approvals, send reminders or trace changes in audit logs. I like writing code that other developers can maintain." />
+</p>
 
 ## 🛠️ Technology Stack
 

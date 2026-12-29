@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="206" viewBox="0 0 256 206" role="img">
+<title>What I build</title>
+<defs><linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#fff2f8"/><stop offset="55%" stop-color="#ffd6ea"/><stop offset="100%" stop-color="#f9a8d4"/>
+</linearGradient></defs>
+<rect x="3" y="4" width="250" height="198" rx="20" fill="url(#pink)" stroke="#f599c1"/>
+<rect x="17" y="17" width="34" height="34" rx="11" fill="#94134f"/>
+<path transform="translate(23 23) scale(.92)" d="M3 7H21V21H3ZM8 7V3H16V7M3 12Q12 17 21 12M12 13V16" stroke="white" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#3f0b29" font-family="Arial, sans-serif" font-weight="bold">
+<text x="60" y="40" font-size="17">What I build</text>
+<g font-size="14" font-weight="normal" fill="#54203c">
+<text x="17" y="76">I’m a .NET developer. I build</text>
+<text x="17" y="97">apps that help teams run</text>
+<text x="17" y="118">payroll, schedule maintenance</text>
+<text x="17" y="139">and resolve support tickets.</text>
+<text x="17" y="160">I also build AI chat tools and</text>
+<text x="17" y="181">mobile apps.</text>
+</g></g></svg>
