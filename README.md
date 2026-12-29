@@ -99,6 +99,8 @@ I'm a .NET developer focused on building practical, database-driven applications
 
 <p align="center">
   <img width="256" src="./assets/projects/pekata.svg" alt="Pekata — Practice 13-card rummy offline against bots, complete daily goals and track your progress. Android SDK · JavaScript · HTML · CSS · Gradle · Google Play Billing · AdMob. Private source." />
+  <img width="256" src="./assets/projects/qwen-qwen.svg" alt="Qwen Creative (Qwen-Qwen) — Generate images and videos, track progress, and revisit past creations in the studio. C# · ASP.NET Core 10 MVC · EF Core · SQL Server · Razor · JavaScript · AJAX · CSS · WaveSpeedAI · Razorpay. Private source." />
+  <img width="256" src="./assets/projects/down-git.svg" alt="OneDownGit (Down-Git) — Browse GitHub repositories and download selected files and folders as a ZIP archive. C# · ASP.NET Core 10 MVC · Razor · JavaScript · HTML · CSS · GitHub REST API · ZIP. Private source." />
 </p>
 
 ## 🤝 Let's Connect
