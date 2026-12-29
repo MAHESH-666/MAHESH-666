@@ -30,50 +30,21 @@ I'm a .NET developer focused on building practical, database-driven applications
 
 ## 🛠️ Technology Stack
 
-<div align="center">
+### Core stack
 
-**Core stack**
-
-<p>
-  <img width="44" src="https://skillicons.dev/icons?i=cs&amp;theme=dark" alt="C#" />
-  <img width="44" src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" alt=".NET" />
-  <img width="44" src="https://skillicons.dev/icons?i=visualstudio&amp;theme=dark" alt="Visual Studio" />
-  <img width="44" src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" />
-  <img width="44" src="https://skillicons.dev/icons?i=jquery&amp;theme=dark" alt="jQuery" />
-  <img width="44" src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML" />
-  <img width="44" src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS" />
-  <img width="44" src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" alt="Bootstrap" />
-  <img width="44" src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" />
-  <img width="44" src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" />
+<p align="center">
+  <img width="256" height="180" src="./assets/stack/backend.svg" alt=".NET development — C#, .NET, ADO.NET, ASP.NET Core MVC, Entity Framework Core" />
+  <img width="256" height="180" src="./assets/stack/web.svg" alt="Web interfaces — HTML, CSS, JavaScript, Bootstrap, jQuery, AJAX" />
+  <img width="256" height="180" src="./assets/stack/tooling.svg" alt="Tools &amp; platforms — Visual Studio, IIS, Git, GitHub, SQL Server" />
 </p>
 
-<p>
-  <img src="./assets/technology-buttons/aspnet-core-mvc.svg" alt="ASP.NET Core MVC" />
-  <img src="./assets/technology-buttons/entity-framework-core.svg" alt="Entity Framework Core" />
-  <img src="./assets/technology-buttons/sql-server.svg" alt="SQL Server" />
-  <img src="./assets/technology-buttons/ado-net.svg" alt="ADO.NET" />
-  <img src="./assets/technology-buttons/ajax.svg" alt="AJAX" />
-  <img src="./assets/technology-buttons/iis.svg" alt="IIS" />
+### Additional tools I've explored
+
+<p align="center">
+  <img width="256" height="144" src="./assets/stack/apps.svg" alt="App development — Python, MongoDB, React, Next.js" />
+  <img width="256" height="144" src="./assets/stack/cloud.svg" alt="Cloud &amp; containers — Azure, Docker, Kubernetes" />
+  <img width="256" height="144" src="./assets/stack/automation.svg" alt="Automation — Jenkins, Ansible, Terraform" />
 </p>
-
-**Additional tools and areas explored**
-
-<p>
-  <img width="44" src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" />
-  <img width="44" src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" />
-  <img width="44" src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" />
-  <img width="44" src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker" />
-  <img width="44" src="https://skillicons.dev/icons?i=azure&amp;theme=dark" alt="Azure" />
-  <img width="44" src="https://skillicons.dev/icons?i=jenkins&amp;theme=dark" alt="Jenkins" />
-  <img width="44" src="https://skillicons.dev/icons?i=terraform&amp;theme=dark" alt="Terraform" />
-  <img width="44" src="https://skillicons.dev/icons?i=ansible&amp;theme=dark" alt="Ansible" />
-  <img width="44" src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" alt="Kubernetes" />
-  <img width="44" src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" alt="MongoDB" />
-</p>
-
-<sub>Additional tools represent project exposure, labs, or ongoing learning—not a claim of equal expertise in every technology.</sub>
-
-</div>
 
 ---
 

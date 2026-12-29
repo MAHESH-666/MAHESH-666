@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="180" viewBox="0 0 256 180" role="img">
+<title>.NET development</title>
+<defs><linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#fff2f8"/><stop offset="55%" stop-color="#ffd6ea"/><stop offset="100%" stop-color="#f9a8d4"/>
+</linearGradient></defs>
+<rect x="3" y="4" width="250" height="172" rx="20" fill="url(#pink)" stroke="#f599c1"/>
+<rect x="17" y="17" width="34" height="34" rx="11" fill="#94134f"/>
+<path transform="translate(23 23) scale(.92)" d="M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6M3 12C3 17 21 17 21 12" stroke="white" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#3f0b29" font-family="Arial, sans-serif" font-weight="bold">
+<text x="60" y="40" font-size="17">.NET development</text>
+<rect x="17" y="63" width="48" height="29" rx="9" fill="#fff" fill-opacity=".76"/>
+<text x="41" y="82" text-anchor="middle" font-size="13" fill="#71103f">C#</text>
+<rect x="71" y="63" width="60" height="29" rx="9" fill="#fff" fill-opacity=".76"/>
+<text x="101" y="82" text-anchor="middle" font-size="13" fill="#71103f">.NET</text>
+<rect x="137" y="63" width="102" height="29" rx="9" fill="#fff" fill-opacity=".76"/>
+<text x="188" y="82" text-anchor="middle" font-size="13" fill="#71103f">ADO.NET</text>
+<rect x="17" y="99" width="222" height="29" rx="9" fill="#fff" fill-opacity=".76"/>
+<text x="128" y="118" text-anchor="middle" font-size="13" fill="#71103f">ASP.NET Core MVC</text>
+<rect x="17" y="135" width="222" height="29" rx="9" fill="#fff" fill-opacity=".76"/>
+<text x="128" y="154" text-anchor="middle" font-size="13" fill="#71103f">Entity Framework Core</text>
+</g>
+</svg>

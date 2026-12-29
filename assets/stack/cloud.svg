@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="144" viewBox="0 0 256 144" role="img">
+<title>Cloud &amp; containers</title>
+<defs><linearGradient id="pink" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#fff2f8"/><stop offset="55%" stop-color="#ffdbe2"/><stop offset="100%" stop-color="#ffa7c9"/>
+</linearGradient></defs>
+<rect x="3" y="4" width="250" height="136" rx="20" fill="url(#pink)" stroke="#f599c1"/>
+<rect x="17" y="17" width="34" height="34" rx="11" fill="#94134f"/>
+<path transform="translate(23 23) scale(.92)" d="M6 19A5 5 0 0 1 5 9A7 7 0 0 1 19 10A4.5 4.5 0 0 1 18 19Z" stroke="white" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#3f0b29" font-family="Arial, sans-serif" font-weight="bold">
+<text x="60" y="40" font-size="17">Cloud &amp; containers</text>
+<rect x="17" y="63" width="108" height="29" rx="9" fill="#fff" fill-opacity=".76"/>
+<text x="71" y="82" text-anchor="middle" font-size="13" fill="#71103f">Azure</text>
+<rect x="131" y="63" width="108" height="29" rx="9" fill="#fff" fill-opacity=".76"/>
+<text x="185" y="82" text-anchor="middle" font-size="13" fill="#71103f">Docker</text>
+<rect x="17" y="99" width="222" height="29" rx="9" fill="#fff" fill-opacity=".76"/>
+<text x="128" y="118" text-anchor="middle" font-size="13" fill="#71103f">Kubernetes</text>
+</g>
+</svg>
